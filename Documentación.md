@@ -25,9 +25,12 @@ de ecg además de diagnósticos y notificaciones oportunas para que el personal 
 digitalización de la señal, otro problema que se afronta es la filtración del ruido al capturar la señal de ecg, para esto se proponen hasta 6 formas de filtrado de ruido.
 Uno de los papers hace uso de un modulo ESP8266 WI-FI en un microcontrolador Arduino y el protocolo MQTT, enfocado en comunicaciones livianas. La idea del paper es construir un prototupo simple de un sensor inalambrico para la monitorizacion cardiaca. El sistema incluye 4 partes, el sensor ccardiaco, un microcontrolador con el modulo ESP8266 Wi-Fi, MQTT en la raspberry pi y software de monitoreo. Los sensores se conectan a la raspberry pi, qué hace de MQTT broker, y este envia la infromacion a un cliente MQTT qué es el software de monitoreo. Tambien hace una breve explicacion de las diferencias entre el protocolo HTTP y el MQTT, demostrando qué el ultimo es una opcion más confiable en situaciones donde la velocidad de transmision es clave. Ademas de esto, es facilmente escalable a los nodos sensores y tiene muy poca carga de codigo en los , algo crucial cuando hay ancho de banda limitado.
 Usan el software de broker MQTT Mosquitto, qué es open source y un cliente de software desarrollado en Node.js para la evaluacion inicial de los pacientes. Finalmente realizan pruebas de error de los datos obtenidos segun los sensores y manualmente, determinando errores de 2% a 6, incrementadose con la distancia entre sensores y el router usado.
-
+***
 
 ## Arquitectura 
+## Architecture
+
+***
 
 ## Guias de uso
 * [AD8232 Heart Rate Monitor Hookup Guide](https://learn.sparkfun.com/tutorials/ad8232-heart-rate-monitor-hookup-guide/all)

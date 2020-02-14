@@ -9,6 +9,8 @@
 * [Edge cognitive computing based smart healthcare system](https://www.sciencedirect.com/science/article/pii/S0167739X17326766)
 * [Edge Computing for Smart Health: Context-Aware Approaches, Opportunities, and Challenges](https://ieeexplore.ieee.org/abstract/document/8674240)
 * [Gettin Started with Raspberry Pi](https://www.blackmagicboxes.com/wp-content/uploads/2016/12/makestartingpibook.pdf)
+[Raspberry Pi as Internet of Things hardware:
+Performances and Constraints](https://www.researchgate.net/profile/Vladimir_Vujovic/publication/280344140_ELI16_Maksimovic_Vujovic_Davidovic_Milosevic_Perisic/links/55b3368608ae9289a08594aa.pdf)
 ***
 ## Relevant aspects
 Currently, heart disease is one of the most recurring causes of death around the world, to prevent a heart disease from fully developing and becoming capable of being fatal preventive diagnoses become very relevant, one of the best techniques from the electrocardiograms (ecg) are diagnostic, this technique is based on measuring the electrical signals of the heart muscles to detect abnormalities in the functioning of the heart, however, the devices capable of making measurements of these signals are available in few hospitals, because

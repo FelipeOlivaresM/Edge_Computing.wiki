@@ -35,6 +35,7 @@ Usan el software de broker MQTT Mosquitto, qué es open source y un cliente de s
 
 ## Guias de uso
 * [AD8232 Heart Rate Monitor Hookup Guide](https://learn.sparkfun.com/tutorials/ad8232-heart-rate-monitor-hookup-guide/all)
+* [Gettin Started with Raspberry Pi](https://www.blackmagicboxes.com/wp-content/uploads/2016/12/makestartingpibook.pdf)
 
 
 

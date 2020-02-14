@@ -27,7 +27,37 @@ digitalización de la señal, otro problema que se afronta es la filtración del
 Uno de los papers hace uso de un modulo ESP8266 WI-FI en un microcontrolador Arduino y el protocolo MQTT, enfocado en comunicaciones livianas. La idea del paper es construir un prototupo simple de un sensor inalambrico para la monitorizacion cardiaca. El sistema incluye 4 partes, el sensor ccardiaco, un microcontrolador con el modulo ESP8266 Wi-Fi, MQTT en la raspberry pi y software de monitoreo. Los sensores se conectan a la raspberry pi, qué hace de MQTT broker, y este envia la infromacion a un cliente MQTT qué es el software de monitoreo. Tambien hace una breve explicacion de las diferencias entre el protocolo HTTP y el MQTT, demostrando qué el ultimo es una opcion más confiable en situaciones donde la velocidad de transmision es clave. Ademas de esto, es facilmente escalable a los nodos sensores y tiene muy poca carga de codigo en los , algo crucial cuando hay ancho de banda limitado.
 Usan el software de broker MQTT Mosquitto, qué es open source y un cliente de software desarrollado en Node.js para la evaluacion inicial de los pacientes. Finalmente realizan pruebas de error de los datos obtenidos segun los sensores y manualmente, determinando errores de 2% a 6, incrementadose con la distancia entre sensores y el router usado.
 ***
+##Hardware:
+###raspberry pi:
+Es una placa computadora de bajo coste desarrollada en el Reino Unido por la Fundación Raspberry pi, con el objetivo de estimular la enseñanza de la informática en las escuelas. La placa Raspberry Pi 3 modelo B es la tercera generación de Raspberry Pi
+Especificaciones
+CPU Quad Core 1.2GHz Broadcom BCM2837 de 64 bits
+• 1 GB de RAM
+• BCM43438 wireless LAN y Bluetooth Low Energy (BLE) a bordo
+• GPIO extendido de 40 pines
+• 4 puertos USB 2
+• Salida estéreo de 4 polos y puerto de vídeo compuesto
+• HDMI de tamaño completo
+• Puerto de cámara CSI para conectar una cámara Raspberry Pi
+• Puerto de pantalla DSI para conectar una pantalla táctil Raspberry Pi
+• Puerto Micro SD para cargar su sistema operativo y almacenar datos
+• Fuente de alimentación Micro USB conmutada mejorada hasta 2.5A
 
+###Arduino:
+
+Es una plataforma de computación física de código abierto basada en una placa de microcontrolador simple, y un entorno de desarrollo para software de escritura para la placa. Puede recibir información de una variedad de sensores y puede afectar su entorno controlando luces, motores y otros actuadores. El microcontrolador en la placa de hardware se puede programar utilizando el lenguaje de programación Arduino y el Arduino Integrated Development Environment (IDE). Arduino admite dos modos de trabajo, independiente o conectado a una computadora mediante un cable USB
+
+###Modulo ECG AD8232
+El módulo AD8232 permite registrar la actividad eléctrica del corazón, es decir, obtener un electrocardiograma o ECG. El electrocardiograma (EKG o ECG) es una prueba diagnóstica no invasiva que evalúa el ritmo y la función cardiaca a través de un registro de la actividad eléctrica del corazón. Esta actividad eléctrica se puede recoger a través de unos electrodos colocados en la piel, específicamente en la parte anterior del pecho, en los brazos y piernas. este modulo esta integrado con amplificadores de señal y filtros de ruido especialmente calibrados para las señales ECG. El módulo suprime el ruido de 60Hz generado por la electricidad doméstica. La salida del módulo es de tipo analógico.
+
+##Software:
+###Arduino IDE:
+Arduino IDE es un entorno de desarrollo y en él se realiza la programación de cada una de las placas de Arduino. Tiene como base el entorno de Processing al igual que un lenguaje de programación fundamentado en Wiring.
+
+###Raspbian OS:
+Raspbian es el sistema operativo recomendado para Raspberry Pi (al estar optimizado para su hardware) y se basa en una distribución de GNU/Linux llamada Debian.
+
+***
 ## Arquitectura 
 ## Architecture
 

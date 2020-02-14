@@ -1,14 +1,14 @@
 # Welcome to the Edge_Computing wiki!
 # Bienvenido a la wiki de Edge Computing
 
-## Paper
+## Documentation
 ## Documentos
 * [A wearable sensor-based activity prediction system to facilitate edge computing in smart healthcare system](https://www.sciencedirect.com/science/article/abs/pii/S0743731518306270)
 * [Real-Time Signal Quality-Aware ECG Telemetry System for IoT-Based Health Care Monitoring](https://ieeexplore.ieee.org/abstract/document/7857776)
 * [Wireless Heart Rate Monitoring System using MQTT ](https://core.ac.uk/download/pdf/82790774.pdf)
 * [Edge cognitive computing based smart healthcare system](https://www.sciencedirect.com/science/article/pii/S0167739X17326766)
 * [Edge Computing for Smart Health: Context-Aware Approaches, Opportunities, and Challenges](https://ieeexplore.ieee.org/abstract/document/8674240)
-
+* [Gettin Started with Raspberry Pi](https://www.blackmagicboxes.com/wp-content/uploads/2016/12/makestartingpibook.pdf)
 ***
 ## Relevant aspects
 Currently, heart disease is one of the most recurring causes of death around the world, to prevent a heart disease from fully developing and becoming capable of being fatal preventive diagnoses become very relevant, one of the best techniques from the electrocardiograms (ecg) are diagnostic, this technique is based on measuring the electrical signals of the heart muscles to detect abnormalities in the functioning of the heart, however, the devices capable of making measurements of these signals are available in few hospitals, because

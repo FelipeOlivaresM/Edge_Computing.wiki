@@ -8,8 +8,7 @@
 * [Wireless Heart Rate Monitoring System using MQTT ](https://core.ac.uk/download/pdf/82790774.pdf)
 * [Edge cognitive computing based smart healthcare system](https://www.sciencedirect.com/science/article/pii/S0167739X17326766)
 * [Edge Computing for Smart Health: Context-Aware Approaches, Opportunities, and Challenges](https://ieeexplore.ieee.org/abstract/document/8674240)
-* [Gettin Started with Raspberry Pi](https://www.blackmagicboxes.com/wp-content/uploads/2016/12/makestartingpibook.pdf)
-[Raspberry Pi as Internet of Things hardware:
+* [Raspberry Pi as Internet of Things hardware:
 Performances and Constraints](https://www.researchgate.net/profile/Vladimir_Vujovic/publication/280344140_ELI16_Maksimovic_Vujovic_Davidovic_Milosevic_Perisic/links/55b3368608ae9289a08594aa.pdf)
 ***
 ## Relevant aspects

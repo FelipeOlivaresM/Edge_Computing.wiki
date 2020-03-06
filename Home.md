@@ -53,7 +53,7 @@ Es una plataforma de computación física de código abierto basada en una placa
 ### Modulo ECG AD8232
 El módulo AD8232 permite registrar la actividad eléctrica del corazón, es decir, obtener un electrocardiograma o ECG. El electrocardiograma (EKG o ECG) es una prueba diagnóstica no invasiva que evalúa el ritmo y la función cardiaca a través de un registro de la actividad eléctrica del corazón. Esta actividad eléctrica se puede recoger a través de unos electrodos colocados en la piel, específicamente en la parte anterior del pecho, en los brazos y piernas. este modulo esta integrado con amplificadores de señal y filtros de ruido especialmente calibrados para las señales ECG. El módulo suprime el ruido de 60Hz generado por la electricidad doméstica. La salida del módulo es de tipo analógico.
 
-![](https://github.com/FelipeOlivaresM/Edge_Computing/blob/master/arduino.jpg)
+![](https://github.com/FelipeOlivaresM/Edge_Computing/blob/master/ecg.jpg)
 
 ## Software:
 ### Arduino IDE:
@@ -63,7 +63,7 @@ Arduino IDE es un entorno de desarrollo y en él se realiza la programación de 
 Raspbian es el sistema operativo recomendado para Raspberry Pi (al estar optimizado para su hardware) y se basa en una distribución de GNU/Linux llamada Debian.
 
 ***
-## Arquitectura 
+## Architecture 
 
 ![](https://github.com/FelipeOlivaresM/Edge_Computing/blob/master/diagrama%20de%20flujo%20EoT.png)
 
@@ -76,11 +76,10 @@ Raspbian es el sistema operativo recomendado para Raspberry Pi (al estar optimiz
 
 
 
-## Architecture
 
 ***
 
-## Guias de uso
+## User Guide
 * [AD8232 Heart Rate Monitor Hookup Guide](https://learn.sparkfun.com/tutorials/ad8232-heart-rate-monitor-hookup-guide/all)
 * [Gettin Started with Raspberry Pi](https://www.blackmagicboxes.com/wp-content/uploads/2016/12/makestartingpibook.pdf)
 

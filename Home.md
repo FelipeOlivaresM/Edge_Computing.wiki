@@ -68,8 +68,8 @@ Raspbian es el sistema operativo recomendado para Raspberry Pi (al estar optimiz
 ### General Solution
 ![](https://github.com/FelipeOlivaresM/Edge_Computing/blob/master/DiagramaEspecifico.jpeg)
 
-### Especific Solution
-![](https://github.com/FelipeOlivaresM/Edge_Computing/blob/master/diagrama%20de%20flujo%20EoT.png)
+### Particulary Solution
+![](https://github.com/FelipeOlivaresM/Edge_Computing/blob/master/Diagrama%20de%20bloques%20EoT.png)
 
 ### Conection Sensor to Arduino
 ![](https://github.com/FelipeOlivaresM/Edge_Computing/blob/master/EstructuradeConexion.jpeg)

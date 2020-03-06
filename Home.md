@@ -28,7 +28,7 @@ Uno de los papers hace uso de un modulo ESP8266 WI-FI en un microcontrolador Ard
 Usan el software de broker MQTT Mosquitto, qué es open source y un cliente de software desarrollado en Node.js para la evaluacion inicial de los pacientes. Finalmente realizan pruebas de error de los datos obtenidos segun los sensores y manualmente, determinando errores de 2% a 6, incrementadose con la distancia entre sensores y el router usado.
 ***
 ## Hardware:
-### raspberry pi:
+### Raspberry pi:
 Es una placa computadora de bajo coste desarrollada en el Reino Unido por la Fundación Raspberry pi, con el objetivo de estimular la enseñanza de la informática en las escuelas. La placa Raspberry Pi 3 modelo B es la tercera generación de Raspberry Pi
 Especificaciones
 CPU Quad Core 1.2GHz Broadcom BCM2837 de 64 bits
@@ -43,6 +43,7 @@ CPU Quad Core 1.2GHz Broadcom BCM2837 de 64 bits
 • Puerto Micro SD para cargar su sistema operativo y almacenar datos
 • Fuente de alimentación Micro USB conmutada mejorada hasta 2.5A
 
+![](https://github.com/FelipeOlivaresM/Edge_Computing/blob/master/rapsberry.jpg)
 ### Arduino:
 
 Es una plataforma de computación física de código abierto basada en una placa de microcontrolador simple, y un entorno de desarrollo para software de escritura para la placa. Puede recibir información de una variedad de sensores y puede afectar su entorno controlando luces, motores y otros actuadores. El microcontrolador en la placa de hardware se puede programar utilizando el lenguaje de programación Arduino y el Arduino Integrated Development Environment (IDE). Arduino admite dos modos de trabajo, independiente o conectado a una computadora mediante un cable USB

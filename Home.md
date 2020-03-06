@@ -46,10 +46,14 @@ CPU Quad Core 1.2GHz Broadcom BCM2837 de 64 bits
 ![](https://github.com/FelipeOlivaresM/Edge_Computing/blob/master/rapsberry.jpg)
 ### Arduino:
 
-Es una plataforma de computación física de código abierto basada en una placa de microcontrolador simple, y un entorno de desarrollo para software de escritura para la placa. Puede recibir información de una variedad de sensores y puede afectar su entorno controlando luces, motores y otros actuadores. El microcontrolador en la placa de hardware se puede programar utilizando el lenguaje de programación Arduino y el Arduino Integrated Development Environment (IDE). Arduino admite dos modos de trabajo, independiente o conectado a una computadora mediante un cable USB
+Es una plataforma de computación física de código abierto basada en una placa de microcontrolador simple, y un entorno de desarrollo para software de escritura para la placa. Puede recibir información de una variedad de sensores y puede afectar su entorno controlando luces, motores y otros actuadores. El microcontrolador en la placa de hardware se puede programar utilizando el lenguaje de programación Arduino y el Arduino Integrated Development Environment (IDE). Arduino admite dos modos de trabajo, independiente o conectado a una computadora mediante un cable USB.
+
+![](https://github.com/FelipeOlivaresM/Edge_Computing/blob/master/arduino.jpg)
 
 ### Modulo ECG AD8232
 El módulo AD8232 permite registrar la actividad eléctrica del corazón, es decir, obtener un electrocardiograma o ECG. El electrocardiograma (EKG o ECG) es una prueba diagnóstica no invasiva que evalúa el ritmo y la función cardiaca a través de un registro de la actividad eléctrica del corazón. Esta actividad eléctrica se puede recoger a través de unos electrodos colocados en la piel, específicamente en la parte anterior del pecho, en los brazos y piernas. este modulo esta integrado con amplificadores de señal y filtros de ruido especialmente calibrados para las señales ECG. El módulo suprime el ruido de 60Hz generado por la electricidad doméstica. La salida del módulo es de tipo analógico.
+
+![](https://github.com/FelipeOlivaresM/Edge_Computing/blob/master/arduino.jpg)
 
 ## Software:
 ### Arduino IDE:
@@ -60,6 +64,18 @@ Raspbian es el sistema operativo recomendado para Raspberry Pi (al estar optimiz
 
 ***
 ## Arquitectura 
+
+![](https://github.com/FelipeOlivaresM/Edge_Computing/blob/master/diagrama%20de%20flujo%20EoT.png)
+
+![](https://github.com/FelipeOlivaresM/Edge_Computing/blob/master/DiagramaEspecifico.jpeg)
+
+
+![](https://github.com/FelipeOlivaresM/Edge_Computing/blob/master/EstructuradeConexion.jpeg)
+
+![](https://github.com/FelipeOlivaresM/Edge_Computing/blob/master/Diagramadelocalizacion.jpeg)
+
+
+
 ## Architecture
 
 ***
